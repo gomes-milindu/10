@@ -1,0 +1,15 @@
+@theme{
+
+    --font-primary: 'Beacon Aesthetic', sans-serif;
+    --font-secondary: 'Inter', sans-serif;
+
+    /* font-colors */
+    --color-primary: #e08a00;
+    --color-secondary: #4A5565;
+}
+
+
+body {
+  font-family: 'Beacon Aesthetic', sans-serif;
+  font-family: 'Inter', sans-serif;
+}

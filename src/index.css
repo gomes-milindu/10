@@ -1,0 +1,36 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+@theme{
+
+    --font-primary: 'Beacon Aesthetic', sans-serif;
+    --font-secondary: 'Inter', sans-serif;
+
+    /* font-colors */
+    --color-primary: #e08a00;
+    --color-secondary: #4A5565;
+}
+
+/* Beacon Aesthetic: if you have local font files, put them in src/assets/fonts
+   and update the `src` below to point to the correct filename(s). */
+@font-face {
+  font-family: 'Beacon Aesthetic';
+  src: local('Beacon Aesthetic');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* helper class to apply the Beacon Aesthetic font */
+.font-beacon { font-family: 'Beacon Aesthetic', sans-serif; }
+
+body {
+  font-family: 'Beacon Aesthetic', 'Inter', sans-serif;
+}
+
+@theme{
+  --breakpoint-sm: 430px;
+  --breakpoint-md: 834px;
+  --breakpoint-lg: 1560px;
+  --breakpoint-xl:1920px;
+}
